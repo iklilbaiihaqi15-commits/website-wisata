@@ -1,0 +1,130 @@
+/* GENERAL LAYOUT */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #6fa088;
+    color: #ffffff;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 28px;
+    text-transform: uppercase;
+}
+
+/* NAVBAR */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 10px 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: rgba(0,0,0,0.3);
+    backdrop-filter: blur(6px);
+
+    z-index: 99;
+}
+
+.nav-links a {
+    margin: 0 12px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #fff;
+}
+
+/* SEARCH BOX */
+.search-box input {
+    padding: 8px 18px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+}
+
+/* HERO */
+.hero {
+    padding-top: 120px;
+    text-align: center;
+    padding-bottom: 40px;
+}
+
+.hero img {
+    width: 300px;
+}
+
+.hero h1 {
+    font-size: 34px;
+    margin-top: 10px;
+}
+
+/* CATEGORY */
+.category {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    padding: 20px 0;
+}
+
+.category button {
+    padding: 10px 25px;
+    border-radius: 25px;
+    border: none;
+    background: #cfe6d9;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* SECTION CONTAINER */
+.section {
+    padding: 40px 20px;
+}
+
+/* GRID FOR CARDS */
+.grid {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+/* CARD STYLE */
+.card {
+    background: rgba(255,255,255,0.15);
+    border-radius: 14px;
+    padding: 15px;
+    text-align: center;
+    backdrop-filter: blur(5px);
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* FORM */
+.feedback form {
+    max-width: 500px;
+    margin: auto;
+}
+
+.feedback input,
+.feedback textarea {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background: #e7f2ed;
+    color: #000;
+}
+
+/* CONTACT */
+.contact {
+    text-align: center;
+}

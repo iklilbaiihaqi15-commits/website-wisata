@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesona Jawa Tengah</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="profile-icon">👤</div>
+
+        <nav class="nav-links">
+            <a href="#home">HOME</a>
+            <a href="#categories">KATEGORI</a>
+            <a href="#kontak">KONTAK</a>
+        </nav>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search…">
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <img class="logo-img" src="logo.png">
+        <h1>PESONA JAWA TENGAH</h1>
+    </section>
+
+    <!-- CATEGORY BUTTONS -->
+    <section id="categories" class="category">
+        <button onclick="scrollToSection('pantai')">Pantai</button>
+        <button onclick="scrollToSection('gunung')">Gunung</button>
+        <button onclick="scrollToSection('budaya')">Budaya</button>
+        <button onclick="scrollToSection('sejarah')">Sejarah</button>
+    </section>
+
+    <!-- PANTAI -->
+    <section id="pantai" class="section">
+        <h2>Pantai</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="pantai menganti.jpg">
+                <h3>Pantai Menganti</h3>
+                <p>Terletak di Kebumen, Jawa Tengah.</p>
+            </div>
+
+            <div class="card">
+                <img src="pantai karang jahe.jpg">
+                <h3>Pantai Karang Jahe</h3>
+                <p>Berada di Kabupaten Rembang.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- GUNUNG -->
+    <section id="gunung" class="section">
+        <h2>Gunung</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="gunung sindoro.webp">
+                <h3>Gunung Sindoro</h3>
+                <p>Terletak di Wonosobo & Temanggung.</p>
+            </div>
+
+            <div class="card">
+                <img src="gunung sumbing.webp">
+                <h3>Gunung Sumbing</h3>
+                <p>Berada di antara 3 kabupaten.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- BUDAYA -->
+    <section id="budaya" class="section">
+        <h2>Budaya</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="kuda lumping.jpg">
+                <h3>Kuda Lumping</h3>
+                <p>Kesenian tradisional Jawa.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEJARAH -->
+    <section id="sejarah" class="section">
+        <h2>Sejarah</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="candi borobudur.jpeg">
+                <h3>Candi Borobudur</h3>
+                <p>Situs warisan dunia UNESCO.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEEDBACK -->
+    <section class="section feedback">
+        <h2>Kritik dan Saran</h2>
+
+        <form>
+            <label>Nama</label>
+            <input type="text" placeholder="Nama anda">
+
+            <label>Pesan</label>
+            <textarea placeholder="Masukkan pesan anda…"></textarea>
+        </form>
+    </section>
+
+    <!-- KONTAK -->
+    <section id="kontak" class="section contact">
+        <h2>Kontak</h2>
+        <p>NO HP : 085930922850</p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
